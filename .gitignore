@@ -1,0 +1,42 @@
+# Dataset
+Metal thermal pattern/
+
+# Models
+models/
+metal_classification/
+static/uploads/
+*.sav
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Model Files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db

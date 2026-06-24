@@ -1,0 +1,2 @@
+C:\Users\hp\AppData\Local\Programs\Python\Python314\Scripts\pip.exe
+C:\Users\hp\AppData\Local\Programs\Python\Python312\Scripts\pip.exe
